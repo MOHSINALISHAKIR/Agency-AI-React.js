@@ -15,7 +15,7 @@ const Hero = () => {
     <p className='text-sm sm:text-lg font-medium text-gray-500 dark:text-white/75 max-w-4/5 sm:max-w-lg pb-3'>Creating meaningful connections and turing big ideas into interactive digital experience</p>
     <div className='relative'>
         <img className='w-full max-w-6xl' src={assets.hero_img} alt="" />
-        {/* <img  src={assets.bgImage1} alt="" className='absolute -top-40 -right-40 sm:-top-30 sm:-right-70 -z-5 dark:hidden' /> */}
+        <img  src={assets.bgImage1} alt="" className='absolute -top-40 -right-30 sm:-top-72 sm:-right-70 -z-10 dark:hidden' />
     </div>
     </div>
   )
